@@ -167,3 +167,4 @@ async function generateAiReply(prompt) {
 app.listen(PORT, () => {
   console.log(`🚀 Server running on port ${PORT}`);
 });
+//this is backup file(old)
